@@ -11,6 +11,11 @@ body { margin: 0; font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, s
 .top { background: var(--brand); color: var(--brand-ink); padding: 22px 0; }
 .top h1 { margin: 0 0 4px; font-size: 1.5rem; }
 .top p { margin: 0; opacity: .9; max-width: 70ch; }
+.badge-info { display: flex; align-items: flex-start; gap: 8px; margin-top: 12px; padding: 8px 12px; max-width: 70ch; font-size: .85rem; line-height: 1.4; color: var(--brand-ink); background: rgba(255, 255, 255, .18); border: 1px solid rgba(255, 255, 255, .45); border-radius: 10px; }
+@supports (background: color-mix(in srgb, red 10%, transparent)) {
+  .badge-info { background: color-mix(in srgb, var(--brand-ink) 14%, transparent); border-color: color-mix(in srgb, var(--brand-ink) 40%, transparent); }
+}
+.badge-info__icon { font-weight: 700; flex: none; }
 .layout { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 18px; padding-top: 18px; padding-bottom: 28px; align-items: start; }
 .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px; margin-bottom: 16px; }
 .card h2 { margin: 0 0 12px; font-size: 1.05rem; display: inline; }
